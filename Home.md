@@ -8,7 +8,7 @@ Welcome to the NF_workshop wiki!
 
 
 ## Before the workshop begins, please check out:
-
+[[Set up UT linux account and environment]]
 
 
 ## Data used in this course:
