@@ -9,7 +9,7 @@
 |9:40    |                           |                             |              |
 |9:50    | Dataset summary           |                             | Ryan         |
 |10:00   | 10 minute break           | :coffee:                    |              |
-|10:10   |                           | [[Lab 01: QC]]              | Ryan         |
+|10:10   |                           |                             | Ryan         |
 |10:20   |                           |                             |              |
 |10:30   |                           |                             |              |
 |10:40   |                           |                             |              |
