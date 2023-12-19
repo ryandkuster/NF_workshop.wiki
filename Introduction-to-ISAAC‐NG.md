@@ -44,7 +44,7 @@ The final line shows node ilm0837 has been set aside for use, and it can now be 
 ssh <node>
 ```
 
-For example, the node ilm0837 would be used in this instance. The text to the left of your shell prompt should now display <user>@<node>, which means you're no longer on the login node. To escape the node, simply type `exit`.
+For example, the node ilm0837 would be used in this instance. The text to the left of your shell prompt should now display "\<user>@\<node>", which means you're no longer on the login node. To escape the node, simply type `exit`.
 
 If you ever want to check which node was allocated, or see your time utilized, run the following from any node:
 
