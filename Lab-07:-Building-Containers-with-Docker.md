@@ -12,7 +12,7 @@ First, you'll need to install the desktop app and CLI tools for [Docker Desktop]
 
 Then, you'll need to create a free account at [DockerHub](https://hub.docker.com).
 
-### Creating a Dockerfile for STAR
+### Creating an Image for STAR
 
 Per the "COMPILING FROM SOURCE" documentation for STAR, we see:
 
@@ -23,7 +23,16 @@ cd STAR/source
 make STAR
 ```
 
-This tells us that if we want to create an image from scratch, at bare minimum we will require `git` and `make`. If you've ever compiled software from source before, you know that the make command is dependent on your system's compiler and maybe a handful of other common packages. 
+This tells us that if we want to create an image from scratch, at bare minimum we will require `git` and `make`. If you've ever compiled software from source before, you know that the make command is dependent on your system's compiler and maybe a handful of other common development packages. Typically, software maintainers will provide a list of prerequisite packages to successfully compile from source. In reality, there will probably be some trial and error to discover the minimum set of packages required to get a package installed successfully. For example, STAR requires binutils, xxd, and _____ in addition to the typical packages for compilation.
 
+### Parts of a Dockerfile
+
+The structure of a Dockerfile will depend on the requirements and intended application of the final image.
+
+See [best practices](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/) for more information.
+
+In general, the potential parts of a Dockerfile are:
+- FROM
+- RUN
 
 ⚠️ Images require the package "procps" in order to run successfully in Nextflow.
