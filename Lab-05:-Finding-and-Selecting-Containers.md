@@ -49,12 +49,23 @@ cat /etc/os-release
 
 The output tells us that the architecture of this container is built on "Debian GNU/Linux 10 (buster)".
 
-Now let's make sure fastqc is available in our path.
+Now let's make sure fastqc is available in our path by running "--version". Let's also change to our "fastq_seqs" directory to actually test out the image.
 
 ```
+cd <path to fastq seqs>
+
 fastqc --version
+
+mkdir shell_test
+fastqc -o shell_test \
+  HBR_Rep1_ERCC-Mix2_Build37-ErccTranscripts-chr22.read1.fastq.gz \
+  HBR_Rep2_ERCC-Mix2_Build37-ErccTranscripts-chr22.read2.fastq.gz
 ```
 
+To exit the interactive shell, simply type:
 
+```
+exit
+```
 
 [BioContainers recipes](https://github.com/BioContainers/containers)
