@@ -12,7 +12,7 @@ First, you'll need to install the desktop app and CLI tools for [Docker Desktop]
 
 Then, you'll need to create a free account at [DockerHub](https://hub.docker.com).
 
-### Creating an Image for STAR
+## Creating an Image for STAR
 
 Per the "COMPILING FROM SOURCE" documentation for STAR, we see:
 
