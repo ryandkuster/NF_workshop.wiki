@@ -7,13 +7,36 @@ Good places to find bioinformatics containers include:
 - [dockerhub](https://hub.docker.com)
 - [galaxy](https://depot.galaxyproject.org/singularity/) (warning, this index page takes some time to load)
 
+## Practice Dataset
+
+For this pipeline, we'll be using a practice RNA-Seq [dataset from the Griffith Lab](https://github.com/griffithlab/rnaseq_tutorial/wiki/RNAseq-Data). This dataset is ideal for practice because it consists of 6 human RNA samples subset down to the 22nd chromosome only.
+
+Navigate to the `NF_workshop directory`, `raw_data`, and `fastq_seqs`. Run the "get_fastq_seqs.sh" command to start downloading the raw fastq reads. While they download, continue below.
+
+## Find FastQC Image
 
 Let's find the first application we want to use in our pipeline, FastQC.
 
 [quay.io BioContainers FastQC](https://quay.io/repository/biocontainers/fastqc)
 
+Although we can just pull the latest image, it's a good practice to look at the recent releases under the "tags" page to see if there are major security concerns. Additionally, providing a image link to a specific release will in theory keep your data analysis pipeline from having interoperability issues down the road if package updates suddenly produce output that clashes with downstream processes.
+
+After assessing the tags and finding the desired version, click on "Fetch Tag" and choose a platform to see an easily copy-and-paste link to the container. For example, `quay.io/biocontainers/fastqc:0.12.1--hdfd78af_0`.
+
+Because ISAAC-NG has singularity already available, we can go ahead and pull this image using the singularity pull command. Given that this image is a docker image, we will need to pull the image by prefixing the above "quay" path with "docker://".
+
 ```
-quay.io/biocontainers/fastqc:0.12.1--hdfd78af_0
+singularity pull docker://quay.io/biocontainers/fastqc:0.12.1--hdfd78af_0
+```
+
+Now we should have "fastqc:0.12.1--hdfd78af_0.sif" sitting in our current directory. Let's take a look at it!
+
+## Interactive Container
+
+Let's run our container in such a way that we can "hop inside" the container and see what it has to offer. Run the following:
+
+```
+singularity shell fastqc_0.12.1--hdfd78af_0.sif
 ```
 
 [BioContainers recipes](https://github.com/BioContainers/containers)
