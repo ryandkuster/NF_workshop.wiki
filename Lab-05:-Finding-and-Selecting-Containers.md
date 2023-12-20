@@ -47,7 +47,7 @@ Once the image loads, try the following commands:
 cat /etc/os-release
 ```
 
-The output tells us that the architecture of this container is built on "Debian GNU/Linux 10 (buster)".
+The output tells us that the architecture of this container is built on "Debian GNU/Linux 10 (buster)". This is pretty cool because at the time of writing this our host node on ISAAC-NG is running "Red Hat Enterprise Linux 8.7 (Ootpa)".
 
 Now let's make sure fastqc is available in our path by running "--version". Let's also change to our "fastq_seqs" directory to actually test out the image.
 
@@ -68,4 +68,18 @@ To exit the interactive shell, simply type:
 exit
 ```
 
-[BioContainers recipes](https://github.com/BioContainers/containers)
+## Running Container Commands with "Exec"
+
+Now that we've seen the functionality of running a Singularity container interactively, we can run the same FastQC command outside the container using `exec`.
+
+```
+cd <path to fastq seqs>
+
+mkdir exec_test
+singularity exec -B $PWD ../../exercises/05_singularity/fastqc_0.12.1--hdfd78af_0.sif \
+fastqc -o exec_test \
+  HBR_Rep1_ERCC-Mix2_Build37-ErccTranscripts-chr22.read1.fastq.gz \
+  HBR_Rep2_ERCC-Mix2_Build37-ErccTranscripts-chr22.read2.fastq.gz
+```
+
+Here we used the $PWD environmental variable to tell Singularity to bind to our current working directory.
