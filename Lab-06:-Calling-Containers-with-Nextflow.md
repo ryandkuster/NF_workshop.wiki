@@ -1,0 +1,21 @@
+# Calling Containers with Nextflow
+
+Now that we've covered the basics of channels, processes, workflows, and choosing containers, it's time to put what we've learned into a framework that we can actually apply to common sequence analysis pipelines.
+
+## Practice Dataset
+
+For this pipeline, we'll be using a practice RNA-Seq [dataset from the Griffith Lab](https://github.com/griffithlab/rnaseq_tutorial/wiki/RNAseq-Data). This dataset is ideal for practice because it consists of 6 human RNA samples subset down to the 22nd chromosome only.
+
+## Input Fastq Files
+
+Previously, we used the `.fromPath()` operator to load our fasta sequence files into a queue channel. Nextflow also includes operators designed specifically for paired-end fastq sequence files using the [fromFilePairs](https://www.nextflow.io/docs/latest/channel.html#fromfilepairs) operator.
+
+The fromFilePairs operator automatically uses glob patterns to detect which files are forward and reverse, and the output channel consists of tuples with the following information
+
+```
+[sample_a, [/my/data/sample_a_1.fastq, /my/data/sample_a_2.fastq]]
+[sample_b, [/my/data/sample_b_1.fastq, /my/data/sample_b_2.fastq]]
+[sample_c, [/my/data/sample_c_1.fastq, /my/data/sample_c_2.fastq]]
+```
+
+We can see that the first element is the sample base name (stripped of the R1/R2 and fastq suffix) and the second element is a nested tuple with the full path to the R1 and R2 reads in order.
