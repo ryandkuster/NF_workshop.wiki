@@ -32,7 +32,10 @@ The structure of a Dockerfile will depend on the requirements and intended appli
 See [best practices](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/) for more information.
 
 In general, the potential parts of a Dockerfile are:
-- FROM
-- RUN
+- **FROM** this will pull a base image, see some [official base images](https://hub.docker.com/search?image_filter=official&q=&type=image)
+- **COPY** this copies files from your working directory into the image at build time
+- **RUN** run actual commands from the base image (this is where most of the action happens)
+- **CMD** these are directions to execute at container run time
+- **ENTRYPOINT** to call container as executable from a specified location, if not specified defaults to /bin/sh
 
 ⚠️ Images require the package "procps" in order to run successfully in Nextflow.
