@@ -36,7 +36,25 @@ Now we should have "fastqc:0.12.1--hdfd78af_0.sif" sitting in our current direct
 Let's run our container in such a way that we can "hop inside" the container and see what it has to offer. Run the following:
 
 ```
-singularity shell fastqc_0.12.1--hdfd78af_0.sif
+singularity shell -B <full path to fastq sequences> fastqc_0.12.1--hdfd78af_0.sif
 ```
+
+:warning: By default, Singularity only mounts the container to your home directory. To allow access to other locations, the "-B" or "bind" variable must be provided. If your directory contains symlinks with source files outside of the mounted directories, singularity will be unable to locate these files.
+
+Once the image loads, try the following commands:
+
+```
+cat /etc/os-release
+```
+
+The output tells us that the architecture of this container is built on "Debian GNU/Linux 10 (buster)".
+
+Now let's make sure fastqc is available in our path.
+
+```
+fastqc --version
+```
+
+
 
 [BioContainers recipes](https://github.com/BioContainers/containers)
