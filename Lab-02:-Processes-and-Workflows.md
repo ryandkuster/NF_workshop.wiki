@@ -115,7 +115,7 @@ The builtin Groovy-based language allows many ways for data to be manipulated an
 
 The workflow is the entry point to a Nextflow pipeline. Like processes, workflows are wrapped in curly brackets and have their own scope. In this example, the process WRITE_ODD is stored in the same "main.nf" file as the main workflow, so WRITE_ODD is in the workflow's scope (the workflow knows it's there).
 
-The two queue channels are created using the ".of()" operator, which essentially makes a queue channel from a list. The "ch_odd" channel is passed as input to the WRITE_ODD process. The remainder of the workflow consists of unused lines of code which are comments. Comments can be made on a single line using "\\\\" per-line or longer, multi-line comments can be wrapped with "\\\*" and "*\\\" as in this example.
+The two queue channels are created using the ".of()" operator, which essentially makes a queue channel from a list. The "ch_odd" channel is passed as input to the WRITE_ODD process. The remainder of the workflow consists of unused lines of code which are comments. Comments can be made on a single line using "//" per-line or longer, multi-line comments can be wrapped with "/\*" and "\*/" as in this example.
 
 ```
 workflow {
