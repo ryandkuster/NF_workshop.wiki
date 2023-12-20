@@ -6,11 +6,15 @@ Although we *could* use a pre-existing container for the splice-aware alignment 
 
 ## Installing Docker Desktop and Creating DockerHub account
 
-[Docker Desktop](https://www.docker.com/products/docker-desktop/)
+The following steps are completely optional, but if you foresee yourself creating custom images these practices should be beneficial.
 
-## Creating a Dockerfile for STAR
+First, you'll need to install the desktop app and CLI tools for [Docker Desktop](https://www.docker.com/products/docker-desktop/).
 
-From the "Compiling from Source" documentation for STAR, we see:
+Then, you'll need to create a free account at [DockerHub](https://hub.docker.com).
+
+### Creating a Dockerfile for STAR
+
+Per the "COMPILING FROM SOURCE" documentation for STAR, we see:
 
 ```
 git clone https://github.com/alexdobin/STAR.git
@@ -19,6 +23,7 @@ cd STAR/source
 make STAR
 ```
 
+This tells us that if we want to create an image from scratch, at bare minimum we will require `git` and `make`. If you've ever compiled software from source before, you know that the make command is dependent on your system's compiler and maybe a handful of other common packages. 
 
 
 ⚠️ Images require the package "procps" in order to run successfully in Nextflow.
