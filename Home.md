@@ -17,6 +17,9 @@ We'll be using a practice RNA-Seq [dataset from the Griffith Lab](https://github
 
 ## Other useful info
 [Nextflow recommended training materials](https://www.nextflow.io/blog/2023/learn-nextflow-in-2023.html)
+
 [Software Carpentries Nextflow Lessons](https://carpentries-incubator.github.io/workflows-nextflow/index.html) (in development)
+
 [Nextflow Slack Channel](https://nextflow.slack.com/join/shared_invite/zt-25g26iem9-AuQsk8mlPnYGKTY11koiog#/shared-invite/email)
+
 [NF-core](https://nf-co.re)
