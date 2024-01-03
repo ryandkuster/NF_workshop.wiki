@@ -4,8 +4,8 @@
 |:-      |:-                         |:-                                  |:-            |
 |9:00    |Workshop Overview          |                                    |Ryan          |
 |9:10    |                           |                                    |              |
-|9:20    |                           |                                    |              |
-|9:30    |                           |[[Lab 01: Introduction to ISAAC‐NG]]|Ryan              |
+|9:20    |                           |[[Lab 01: Introduction to ISAAC‐NG]]|Ryan          |
+|9:30    |                           |                                    |              |
 |9:40    |                           |                                    |              |
 |9:50    |                           |                                    |              |
 |10:00   | 10 minute break           | :coffee:                           |              |
