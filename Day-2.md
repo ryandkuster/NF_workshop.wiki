@@ -5,7 +5,7 @@
 |9:00    |Nextflow projects          |                             |Ryan          |
 |9:10    |                           |                             |              |
 |9:20    |                           |                             |              |
-|9:30    |                           |                             |              |
+|9:30    |                           |[[Lab 04: Structuring Projects and Inputs]]|Ryan              |
 |9:40    |                           |                             |              |
 |9:50    |                           |                             |              |
 |10:00   | 10 minute break           | :coffee:                    |              |
