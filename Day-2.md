@@ -15,7 +15,7 @@
 |10:40   |                           |[[Lab 05: Finding and Selecting Containers]]|Ryan          |
 |10:50   |                           |                             |              |
 |11:00   | 10 minute break           | :coffee:                    |              |
-|11:10   |                           |                             |              |
+|11:10   |                           |[[Lab 06: Calling Containers with Nextflow]]|              |
 |11:20   |                           |                             |              |
 |11:30   |                           |                             |              |
 |11:40   |                           |                             |              |
