@@ -12,7 +12,7 @@
 |10:10   |Introduction to Nextflow   |                                    |Ryan          |
 |10:20   |                           |                                    |              |
 |10:30   |                           |                                    |              |
-|10:40   |                           |                                    |              |
+|10:40   |                           |[[Lab 02: Processes and Workflows]] |              |
 |10:50   |                           |                                    |              |
 |11:00   | 10 minute break           | :coffee:                           |              |
 |11:10   |                           |                                    |              |
