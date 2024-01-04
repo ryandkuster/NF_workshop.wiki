@@ -2,7 +2,7 @@
 
 |**Time**|**Lecture**                |**Lab**                      |**Instructor**|
 |:-      |:-                         |:-                           |:-            |
-|9:00    |                           |                             |              |
+|9:00    |Nextflow projects          |                             |Ryan          |
 |9:10    |                           |                             |              |
 |9:20    |                           |                             |              |
 |9:30    |                           |                             |              |
