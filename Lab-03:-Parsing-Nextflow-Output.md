@@ -31,7 +31,7 @@ The ".nextflow" directory contains cached information and history about previous
 
 As the Nextflow pipeline runs, the work directory is populated with 2 character subdirectories with hexadecimal naming (don't worry). Each of those subdirectories contains one or more nested subdirectories with very long strings such as "5d8ebc456a217b5483706f494ff611" (don't worry). Within each of these nested subdirectories is the actual output from our previous WRITE_ODD process.
 
-Let's see the files:
+Let's see the files (you can go to exercise `03_parsing_output` for matching output):
 
 ```
 ls work/*/*
@@ -55,7 +55,7 @@ work/f5/bc61f8bb9648daa4b8847cc5b48527:
 
 Based on the naming of your output work directory, pick a nested subdirectory and cd into it.
 
-:warning: Your directory naming will be different, just pick one for now.
+:warning: Your directory naming will be different if you're not using exercise `03_parsing_output`, just pick one for now.
 
 ```
 cd work/41/83b3062b0d4389697af9068e0b4fc2
