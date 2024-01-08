@@ -2,15 +2,13 @@
 
 labels
 
-process variables
+process directives such as cpus/maxforks/etc.
 
 profiles
 
 emit names for output
 
 groovy script before command line
-
-calling bash variables vs. nextflow variables
 
 resume feature
 
