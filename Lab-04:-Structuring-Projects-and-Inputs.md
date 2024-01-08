@@ -105,7 +105,7 @@ nextflow ./pipeline/main.nf --fasta_seqs .fasta_seqs --publish_dir results
 
 In our "nextflow.config" file, we define a default value for "fasta_seqs" as false, which allows our main.nf workflow to skip the GET_HEADERS process if params.fasta_seqs is not defined. We'll see in this exercise, that providing a correct path to the fasta_seqs files will allow the workflow to call the GET_HEADERS process successfully. This small experiment shows us that variables that are input from command line will override values in our configuration file. This can be very helpful, as it lets us define defaults for any variable(s) we choose in our pipeline.
 
-Per the [Nextflow training documents](https://www.nextflow.io/docs/latest/config.html):
+It is important to test and understand which variables will be given priority, and inclusion of multiple configuration files can become complext. Per the [Nextflow training documents](https://www.nextflow.io/docs/latest/config.html):
 
 > When a pipeline script is launched, Nextflow looks for configuration files in multiple locations. Since each configuration file can contain conflicting settings, the sources are ranked to determine which settings are applied. Possible configuration sources, in order of priority:
 
