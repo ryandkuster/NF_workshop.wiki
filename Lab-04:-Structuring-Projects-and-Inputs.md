@@ -118,3 +118,27 @@ It is important to test and understand which variables will be given priority, a
 > 7, Values defined within the pipeline script itself (e.g. main.nf)
 
 > When more than one of these options for specifying configurations are used, they are merged, so that the settings in the first override the same settings appearing in the second, and so on.
+
+## Calling Nextflow variables vs. bash variables:
+
+As part of the exercise challenges for this lab, we'll encounter an additional process in the `modules/fasta_utils.nf" file called `CONCAT_HEADERS`. The parts and syntax of this process should be familiar, but notice that within the for-loop of our "script" we see the use of \\$header (backslash before $header). In this instance, $header is the element being iterated over in our bash for-loop, and therefore it is a bash variable, not an input variable for this Nextflow process. It is fine to use bash variables in Nextflow processes, but you must put the escape character (backslash) before the variable name.
+
+
+```
+process CONCAT_HEADERS {
+    publishDir(path: "${publish_dir}/concat", mode: "copy")
+
+    input:
+        path header_files
+
+    output:
+        path "combined_headers.txt", emit: ch_combined
+
+    script:
+        """
+        for header in *txt; do
+          cat \$header >> combined_headers.txt
+        done
+        """
+}
+```
