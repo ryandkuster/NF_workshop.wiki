@@ -4,7 +4,7 @@ labels
 
 process variables
 
-publish directory
+profiles
 
 emit names for output
 
