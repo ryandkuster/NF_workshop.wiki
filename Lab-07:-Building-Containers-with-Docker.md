@@ -38,7 +38,6 @@ In general, the potential parts of a Dockerfile are the following types of instr
 - **CMD** - these are directions to execute at container run time
 - **ENTRYPOINT** - to call container as executable from a specified location, if not specified defaults to /bin/sh
 
-⚠️ Images require the package "procps" in order to run successfully in Nextflow.
 
 ### Writing a Dockerfile
 
@@ -68,7 +67,11 @@ RUN cd ~ && \
   mv STAR /usr/local/bin
 ```
 
-We begin this Dockerfile with the `FROM` instruction, which tells us which base layer to use. This image will be built on Debian 12.2. Although the STAR documentation suggested we would require git and make to compile the software, there are many other developer tools that are assumed to be present. Docker base images are typically "bare-bones" and won't come pre-loaded with these tools, and so we'll need to acquire many of them using 'apt install` before we can compile STAR. Notice we use `RUN` multiple times. The first instruction downloads a list of packages, and the second performs the download for STAR source code, compiles it, then moves the compiled STAR program to /usr/local/bin so it will be available when using the container.
+We begin this Dockerfile with the `FROM` instruction, which tells us which base layer to use. This image will be built on Debian 12.2. Although the STAR documentation suggested we would require git and make to compile the software, there are many other developer tools that are assumed to be present. Docker base images are typically "bare-bones" and won't come pre-loaded with these tools, and so we'll need to acquire many of them using 'apt install` before we can compile STAR.
+
+:warning: Images require the package "procps" in order to run successfully in Nextflow.
+
+Notice we use `RUN` multiple times. The first instruction downloads a list of packages, and the second performs the download for STAR source code, compiles it, then moves the compiled STAR program to /usr/local/bin so it will be available when using the container.
 
 ### Building an image from a Dockerfile
 
@@ -84,5 +87,35 @@ Let's break that down.
 - Building typically will involve root privilege, so we require `sudo`.
 - The specific Docker command `docker build` tells Docker that we are constructing an image.
 - The `--platform linux/amd64` variable specifies the type of host machine we want to use our image on. This is important because by default Docker may be using your host hardware to assume the host hardware (e.g., building on Apple M2 may create an image that can't be used elsewhere).
-- The `t` is our name for this image, which we have named "star". This can also contain a "tag" such as "star:1.0".
+- The `t` is our name for this image, which we have named "star". This can also contain a "tag" such as "star:1.0", but if we provide no tag it will default to "latest".
 - The `.` means to look for the Dockerfile in the current working directory.
+
+If the image successfully builds, we should see it when we run:
+
+```
+docker images
+```
+
+### Pushing our new image to Docker Hub
+
+If you have an existing Docker Hub account, you'll need to first log in to connect your image to that repo.
+
+```
+docker login
+```
+
+Now that we have a named image, we can push it to our personal Docker Hub repository for use by the community!
+
+The first step will be to make a new tag for our image that reflects our Docker Hub username.
+
+```
+docker tag star <username>/star
+```
+
+The final step is to push our image.
+
+```
+sudo docker push <username>/star
+```
+
+Your image is now available for use!
