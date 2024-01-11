@@ -119,3 +119,5 @@ sudo docker push <username>/star
 ```
 
 Your image is now available for use!
+
+For more inspiration and examples of how to produce a Dockerfile, check out any Dockerfiles in the [BioContainers recipes](https://github.com/BioContainers/containers) repository.
