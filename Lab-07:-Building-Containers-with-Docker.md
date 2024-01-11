@@ -69,3 +69,20 @@ RUN cd ~ && \
 ```
 
 We begin this Dockerfile with the `FROM` instruction, which tells us which base layer to use. This image will be built on Debian 12.2. Although the STAR documentation suggested we would require git and make to compile the software, there are many other developer tools that are assumed to be present. Docker base images are typically "bare-bones" and won't come pre-loaded with these tools, and so we'll need to acquire many of them using 'apt install` before we can compile STAR. Notice we use `RUN` multiple times. The first instruction downloads a list of packages, and the second performs the download for STAR source code, compiles it, then moves the compiled STAR program to /usr/local/bin so it will be available when using the container.
+
+### Building an image from a Dockerfile
+
+Once our directory has a file called 'Dockerfile' with all of the appropriate instructions we want, we can build it!
+
+While in the directory, run the following docker command:
+
+```
+sudo docker build --platform linux/amd64 -t star .
+```
+
+Let's break that down.
+- Building typically will involve root privilege, so we require `sudo`.
+- The specific Docker command `docker build` tells Docker that we are constructing an image.
+- The `--platform linux/amd64` variable specifies the type of host machine we want to use our image on. This is important because by default Docker may be using your host hardware to assume the host hardware (e.g., building on Apple M2 may create an image that can't be used elsewhere).
+- The `t` is our tag for this image, which we have named "star".
+- The `.` means to look for the Dockerfile in the current working directory.
