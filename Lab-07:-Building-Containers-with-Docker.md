@@ -31,7 +31,7 @@ The structure of a Dockerfile will depend on the requirements and intended appli
 
 See [best practices](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/) for more information.
 
-In general, the potential parts of a Dockerfile are:
+In general, the potential parts of a Dockerfile are the following types of instructions:
 - **FROM** - this will pull a base image, see some [official base images](https://hub.docker.com/search?image_filter=official&q=&type=image)
 - **COPY** - this copies files from your working directory into the image at build time
 - **RUN** - run actual commands from the base image (this is where most of the action happens)
@@ -39,3 +39,33 @@ In general, the potential parts of a Dockerfile are:
 - **ENTRYPOINT** - to call container as executable from a specified location, if not specified defaults to /bin/sh
 
 ⚠️ Images require the package "procps" in order to run successfully in Nextflow.
+
+### Writing a Dockerfile
+
+For simplicity's sake, we'll be focusing on building a completely self-contained image that requires no local files to be copied. We'll need the `FROM` and `RUN` instructions.
+
+```
+FROM debian:12.2
+
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends \
+      git-all \
+      ca-certificates \
+      make \
+      gcc \
+      g++ \
+      zlib1g-dev \
+      libbz2-dev \
+      libboost-all-dev \
+      binutils \
+      xxd \
+      procps
+
+RUN cd ~ && \
+  git clone https://github.com/alexdobin/STAR.git && \
+  cd STAR/source && \
+  make STAR && \
+  mv STAR /usr/local/bin
+```
+
+Notice we use `RUN` multiple times. 
