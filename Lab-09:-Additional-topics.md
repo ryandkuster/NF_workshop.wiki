@@ -1,4 +1,4 @@
-# Advanced Topics in Processes
+# Advanced Topics in Nextflow
 
 labels
 
@@ -11,5 +11,3 @@ emit names for output
 groovy script before command line
 
 resume feature
-
-[BioContainers recipes](https://github.com/BioContainers/containers)
