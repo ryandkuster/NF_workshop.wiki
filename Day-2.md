@@ -9,7 +9,7 @@
 |9:40    |                           |                             |              |
 |9:50    |                           |                             |              |
 |10:00   | 10 minute break           | :coffee:                    |              |
-|10:10   |Introduction to containers |[Container Intro Slides](https://docs.google.com/presentation/d/1UQIAmL1WeT1Uowk4awh2q_QdhiYy-MEgzOKHwTOZUtw/edit?usp=sharing) |Meg           |
+|10:10   |[Introduction to containers](https://docs.google.com/presentation/d/1UQIAmL1WeT1Uowk4awh2q_QdhiYy-MEgzOKHwTOZUtw/edit?usp=sharing) |                             |Meg           |
 |10:20   |                           |[[Links to more Container Resources]]                             |              |
 |10:30   |                           |                             |              |
 |10:40   |                           |[[Lab 05: Finding and Selecting Containers]]|Beant          |
