@@ -2,7 +2,7 @@
 
 |**Time**|**Lecture**                |**Lab**                      |**Instructor**|
 |:-      |:-                         |:-                           |:-            |
-|9:00    |Nextflow projects          |                             |Ryan          |
+|9:00    |[Nextflow projects](https://docs.google.com/presentation/d/1eN9WsMwuMYXcadT9U5QTgBHtRlzzd6gWFKMphTlP7qg/edit?usp=share_link)|                             |Ryan          |
 |9:10    |                           |                             |              |
 |9:20    |                           |                             |              |
 |9:30    |                           |[[Lab 04: Structuring Projects and Inputs]]|Ryan           |
