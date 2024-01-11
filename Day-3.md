@@ -2,9 +2,9 @@
 
 |**Time**|**Lecture**                |**Lab**                      |**Instructor**|
 |:-      |:-                         |:-                           |:-            |
-|9:00    |                           |                             |              |
+|9:00    |                           |[[Lab 07: Building Containers with Docker]]|              |
 |9:10    |                           |                             |              |
-|9:20    |                           |[[Lab 07: Building Containers with Docker]]|              |
+|9:20    |                           |                             |              |
 |9:30    |                           |                             |              |
 |9:40    |                           |                             |              |
 |9:50    |                           |                             |              |
