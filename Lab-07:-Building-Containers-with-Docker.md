@@ -84,5 +84,5 @@ Let's break that down.
 - Building typically will involve root privilege, so we require `sudo`.
 - The specific Docker command `docker build` tells Docker that we are constructing an image.
 - The `--platform linux/amd64` variable specifies the type of host machine we want to use our image on. This is important because by default Docker may be using your host hardware to assume the host hardware (e.g., building on Apple M2 may create an image that can't be used elsewhere).
-- The `t` is our tag for this image, which we have named "star".
+- The `t` is our name for this image, which we have named "star". This can also contain a "tag" such as "star:1.0".
 - The `.` means to look for the Dockerfile in the current working directory.
