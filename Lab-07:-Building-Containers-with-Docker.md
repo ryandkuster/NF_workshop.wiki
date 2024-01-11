@@ -68,4 +68,4 @@ RUN cd ~ && \
   mv STAR /usr/local/bin
 ```
 
-Notice we use `RUN` multiple times. 
+We begin this Dockerfile with the `FROM` instruction, which tells us which base layer to use. This image will be built on Debian 12.2. Although the STAR documentation suggested we would require git and make to compile the software, there are many other developer tools that are assumed to be present. Docker base images are typically "bare-bones" and won't come pre-loaded with these tools, and so we'll need to acquire many of them using 'apt install` before we can compile STAR. Notice we use `RUN` multiple times. The first instruction downloads a list of packages, and the second performs the download for STAR source code, compiles it, then moves the compiled STAR program to /usr/local/bin so it will be available when using the container.
