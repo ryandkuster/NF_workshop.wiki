@@ -11,6 +11,8 @@ Good places to find bioinformatics containers include:
 
 For this pipeline, we'll be using a practice RNA-Seq [dataset from the Griffith Lab](https://github.com/griffithlab/rnaseq_tutorial/wiki/RNAseq-Data). This dataset is ideal for practice because it consists of 6 human RNA samples subset down to the 22nd chromosome only.
 
+If you haven't already done so, navigate to the `NF_workshop directory`, `raw_data`, and `fastq_seqs`. Run the `get_fastq_seqs.sh` script to start downloading the raw fastq reads. While they download, continue below.
+
 ## Find FastQC Image
 
 Let's find the first application we want to use in our pipeline, FastQC.
