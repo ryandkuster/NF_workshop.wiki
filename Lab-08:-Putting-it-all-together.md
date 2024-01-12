@@ -2,7 +2,40 @@
 
 If you inspect `exercises/08_putting_it_all_together`, you'll see a Nextflow pipeline using the same organization we used in labs 4 and 6.
 
-Look at the "nextflow.config" file. Notice anything new?
+In `main.nf`, we first state that we're using DSL2, then import the modules containing all of our processes for a simplified RNA-Seq pipeline.
+
+```
+nextflow.enable.dsl=2
+
+include { FASTQC     } from "./modules/fastqc.nf"
+include { MULTIQC    } from "./modules/multiqc.nf"
+include { STAR_INDEX } from "./modules/star.nf"
+include { STAR_MAP   } from "./modules/star.nf"
+```
+
+Our workflow checks if the `params.fastq_seqs` variable is defined within an `if` block. A second, nested if block allows for an optional fastqc and multiqc quality control statistics (toggled on or off with `params.skip_qc`).
+
+
+
+```
+workflow {
+
+    if (params.fastq_seqs) {
+        if (!params.skip_qc) {
+            ch_fastqs = Channel.fromFilePairs("${params.fastq_seqs}/*read{1,2}.fastq.gz", checkIfExists: true, flat:true)
+            FASTQC(ch_fastqs)
+            MULTIQC(FASTQC.out.ch_fastqc.collect())
+        }
+        STAR_INDEX(params.genome, params.annot)
+        STAR_MAP(ch_fastqs, STAR_INDEX.out.star_idx)
+    }
+}
+```
+
+
+
+
+Look at the `nextflow.config` file. Notice anything new?
 
 ```
 params {
