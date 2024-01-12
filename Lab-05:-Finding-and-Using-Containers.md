@@ -1,4 +1,4 @@
-# Finding and Selecting Containers
+# Finding and Using Containers
 
 One of the first steps in using existing hosted images is to find them. There are many sites hosting images, but it's important to select signed images from a trusted source. Fortunately, many of the commonly used images in bioinformatics are hosted via the BioContainers community project or similarly curated groups.
 
