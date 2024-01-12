@@ -8,6 +8,7 @@
 - groovy script before command line
 - resume feature
 - running pipelines in sbatch
+- calling python and similar scripts
 
 
 # Advanced Topics in Containers
