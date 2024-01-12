@@ -8,9 +8,15 @@ For this pipeline, we'll be using a practice RNA-Seq [dataset from the Griffith 
 
 ## Input Fastq Files
 
+In our `main.nf` file, we see a new operator, `fromFilePairs`.
+
+```
+ch_fastqs = Channel.fromFilePairs("${params.fastq_seqs}/*read{1,2}.fastq.gz", checkIfExists: true, flat:true)
+```
+
 Previously, we used the `.fromPath()` operator to load our fasta sequence files into a queue channel. Nextflow also includes operators designed specifically for paired-end fastq sequence files using the [fromFilePairs](https://www.nextflow.io/docs/latest/channel.html#fromfilepairs) operator.
 
-The fromFilePairs operator automatically uses glob patterns to detect which files are forward and reverse, and the output channel consists of tuples with the following information
+The fromFilePairs operator automatically uses glob patterns to detect which files are forward and reverse, and the output channel consists of tuples with the following information:
 
 ```
 [sample_a, [/my/data/sample_a_1.fastq, /my/data/sample_a_2.fastq]]
@@ -18,4 +24,5 @@ The fromFilePairs operator automatically uses glob patterns to detect which file
 [sample_c, [/my/data/sample_c_1.fastq, /my/data/sample_c_2.fastq]]
 ```
 
-We can see that the first element is the sample base name (stripped of the R1/R2 and fastq suffix) and the second element is a nested tuple with the full path to the R1 and R2 reads in order.
+We can see that the first element is the sample base name (stripped of the R1/R2 and fastq suffix) and the second element is a nested tuple with the full path to the R1 and R2 reads in order. Very useful!
+
