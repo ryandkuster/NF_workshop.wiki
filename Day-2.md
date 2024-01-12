@@ -11,11 +11,11 @@
 |10:00   | 10 minute break           | :coffee:                    |              |
 |10:10   |[Introduction to containers](https://docs.google.com/presentation/d/1UQIAmL1WeT1Uowk4awh2q_QdhiYy-MEgzOKHwTOZUtw/edit?usp=sharing) |                             |Meg           |
 |10:20   |                           |[[Links to more Container Resources]]                             |              |
-|10:30   |                           |                             |              |
+|10:30   |Container Caveats          |                             |Beant         |
 |10:40   |                           ||               |
-|10:50   |                           |                             |              |
-|11:00   | 10 minute break           | :coffee:                    |              |
-|11:10   |                           |[[Lab 05: Finding and Running Containers]]|Beant         |
+|10:50   |                           |[[Lab 05: Finding and Using Containers]]|Meg and Beant              |
+|11:00   |                           |                             |              |
+|11:10   |                           |                             |              |
 |11:20   |                           |                             |              |
 |11:30   |                           |                             |              |
 |11:40   |                           |                             |              |
