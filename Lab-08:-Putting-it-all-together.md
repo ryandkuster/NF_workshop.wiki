@@ -13,9 +13,7 @@ include { STAR_INDEX } from "./modules/star.nf"
 include { STAR_MAP   } from "./modules/star.nf"
 ```
 
-Our workflow checks if the `params.fastq_seqs` variable is defined within an `if` block. A second, nested if block allows for an optional fastqc and multiqc quality control statistics (toggled on or off with `params.skip_qc`).
-
-
+Now let's see our workflow.
 
 ```
 workflow {
@@ -32,10 +30,18 @@ workflow {
 }
 ```
 
+Our workflow checks if the `params.fastq_seqs` variable is defined within an `if` block. A second, nested if block allows for an optional fastqc and multiqc quality control statistics (toggled on or off with `params.skip_qc`).
+
+:star: What is the new operator we use in this workflow? How can we see what the structure of this channel might be?
+
+:star:Take a moment to see if you can tell where every `params` parameter is coming from.
 
 
 
-Look at the `nextflow.config` file. Notice anything new?
+
+Look at the `nextflow.config` file.
+
+:star: Notice anything new?
 
 ```
 params {
