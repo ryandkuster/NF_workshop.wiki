@@ -17,6 +17,6 @@
 |11:00   | 10 minute break           | :coffee:                    |              |
 |11:10   |More container info.       |                             |              |
 |11:20   |                           |                             |              |
-|11:30   |                           |[[Lab 06: Calling Containers with Nextflow]]|Ryan          |
+|11:30   |                           |                             |              |
 |11:40   |                           |                             |              |
 |11:50   |                           |                             |              |
