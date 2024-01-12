@@ -15,7 +15,7 @@
 |10:40   |                           ||               |
 |10:50   |                           |                             |              |
 |11:00   | 10 minute break           | :coffee:                    |              |
-|11:10   |More container info.       |[[Lab 05: Finding and Selecting Containers]]|Beant         |
+|11:10   |                           |[[Lab 05: Finding and Selecting Containers]]|Beant         |
 |11:20   |                           |                             |              |
 |11:30   |                           |                             |              |
 |11:40   |                           |                             |              |
