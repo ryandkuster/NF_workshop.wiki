@@ -6,7 +6,7 @@ Now that we've covered the basics of channels, processes, workflows, and choosin
 
 For this pipeline, we'll be using a practice RNA-Seq [dataset from the Griffith Lab](https://github.com/griffithlab/rnaseq_tutorial/wiki/RNAseq-Data). This dataset is ideal for practice because it consists of 6 human RNA samples subset down to the 22nd chromosome only.
 
-## Input Fastq Files
+## Input Fastq Files with fromFilePairs
 
 In our `main.nf` file, we see a new operator, `fromFilePairs`.
 
@@ -26,3 +26,13 @@ The fromFilePairs operator automatically uses glob patterns to detect which file
 
 We can see that the first element is the sample base name (stripped of the R1/R2 and fastq suffix) and the second element is a nested tuple with the full path to the R1 and R2 reads in order. Very useful!
 
+If we inspect the process where this `ch_fastqs` channel is passed in `modules/fastqc.nf`, we see this format is being types as a `tuple`, and each of its components is also typed as a `val` or a `path`.
+
+```
+input:
+    tuple val(id), path(r1), path(r2)
+```
+
+## Process Directives for Container Use
+
+While we're in `modules/fastqc.nf`, 
