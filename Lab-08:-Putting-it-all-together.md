@@ -38,8 +38,6 @@ workflow {
 
 Our workflow checks if the `params.fastq_seqs` variable is defined within an `if` block. A second, nested if block allows for an optional fastqc and multiqc quality control statistics (toggled on or off with `params.skip_qc`). After the optional QC steps, `STAR_INDEX` creates an index which is passed to the alignment step, `STAR_MAP`.
 
-:star: What is the new operator we use in this workflow? How can we see what the structure of this channel might be?
-
 :star:Take a moment to see if you can tell where every `params` parameter is coming from.
 
 
