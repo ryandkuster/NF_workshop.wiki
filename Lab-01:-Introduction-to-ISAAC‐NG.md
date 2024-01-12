@@ -87,7 +87,7 @@ singularity --version
 ```
 
 
-# Summary
+# Cancelling requested jobs
 
 Congratulations! You've accessed ISAAC-NG HPSC via `ssh`, requested an interactive session with `salloc` and `ssh`, searched and loaded packages using `module` and should be ready to perform most of the exercises in the labs. Remember, to exit your interactive session, simply type `exit`. Depending on the time requested for a resource, if you are truly finished and have exited the node, it is good practice to stop the resource from being needlessly used by running:
 
@@ -96,3 +96,13 @@ scancel <jobid>
 ```
 
 The job id in this example would be 1140170, and you can always check by running squeue -u <user>.
+
+
+# Copying data from ISAAC-NG
+
+Data from ISAAC-NG can be copied using secure copy, `scp`. Rather than using the login node (login.isaac.utk.edu), we'll use one of the dedicated data transfer nodes.
+
+```
+scp <user>@dtn1.isaac.utk.edu:/lustre/isaac/proj/UTK0262/<remaining path to data you want to copy>
+```
+:warning: If you are using scp on MacOS, the portion of the scp command beginning with you username through the end of the path must be wrapped in quotes.
