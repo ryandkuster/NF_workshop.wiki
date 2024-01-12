@@ -1,6 +1,12 @@
 # Putting it all together
 
+The goal of this lab is to utilize the skills we've built in the past two days to make a simple RNA-Seq analysis pipeline that performs QC and maps reads to a reference genome using the custom built STAR image.
+
+## Viewing the RNA-Seq pipeline
+
 If you inspect `exercises/08_putting_it_all_together`, you'll see a Nextflow pipeline using the same organization we used in labs 4 and 6.
+
+### Inspecting the workflow
 
 In `main.nf`, we first state that we're using DSL2, then import the modules containing all of our processes for a simplified RNA-Seq pipeline.
 
@@ -30,18 +36,16 @@ workflow {
 }
 ```
 
-Our workflow checks if the `params.fastq_seqs` variable is defined within an `if` block. A second, nested if block allows for an optional fastqc and multiqc quality control statistics (toggled on or off with `params.skip_qc`).
+Our workflow checks if the `params.fastq_seqs` variable is defined within an `if` block. A second, nested if block allows for an optional fastqc and multiqc quality control statistics (toggled on or off with `params.skip_qc`). After the optional QC steps, `STAR_INDEX` creates an index which is passed to the alignment step, `STAR_MAP`.
 
 :star: What is the new operator we use in this workflow? How can we see what the structure of this channel might be?
 
 :star:Take a moment to see if you can tell where every `params` parameter is coming from.
 
 
-
+### Inspecting the configuration
 
 Look at the `nextflow.config` file.
-
-:star: Notice anything new?
 
 ```
 params {
@@ -70,5 +74,18 @@ report {
 timeline{
     enabled = true
     file    = "${process.publish_dir}/summary/timeline.html"
+}
+```
+
+:star: Notice anything new?
+
+We've added a process label "star" under the process scope:
+
+```
+process {
+    publish_dir = "${params.publish_dir}"
+        withLabel: star {
+            cpus = 2
+        }
 }
 ```
