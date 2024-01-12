@@ -100,7 +100,7 @@ The job id in this example would be 1140170, and you can always check by running
 
 # Copying data from ISAAC-NG
 
-Data from ISAAC-NG can be copied using secure copy, `scp`. Rather than using the login node (login.isaac.utk.edu), we'll use one of the dedicated data transfer nodes.
+Data from ISAAC-NG can be copied using secure copy, `scp`. Rather than using the login node (login.isaac.utk.edu), we'll use one of the dedicated [data transfer nodes](https://oit.utk.edu/hpsc/isaac-open-enclave-new-kpb/data-transfer-new-cluster-kpb-2/).
 
 ```
 scp <user>@dtn1.isaac.utk.edu:/lustre/isaac/proj/UTK0262/<remaining path to data you want to copy>
