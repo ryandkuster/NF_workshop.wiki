@@ -2,11 +2,11 @@
 
 |**Time**|**Lecture**                |**Lab**                      |**Instructor**|
 |:-      |:-                         |:-                           |:-            |
-|9:00    |                           |[[Lab 07: Building Containers with Docker]]|              |
+|9:00    |                           |[[Lab 06: Calling Containers with Nextflow]]|Ryan          |
 |9:10    |                           |                             |              |
 |9:20    |                           |                             |              |
 |9:30    |                           |                             |              |
-|9:40    |                           |                             |              |
+|9:40    |                           |[[Lab 07: Building Containers with Docker]]|Ryan          |
 |9:50    |                           |                             |              |
 |10:00   | 10 minute break           | :coffee:                    |              |
 |10:10   |                           |[[Lab 08: Putting it all together]]|              |
