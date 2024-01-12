@@ -105,4 +105,4 @@ Data from ISAAC-NG can be copied using secure copy, `scp`. Rather than using the
 ```
 scp <user>@dtn1.isaac.utk.edu:/lustre/isaac/proj/UTK0262/<remaining path to data you want to copy>
 ```
-:warning: If you are using scp on MacOS, the portion of the scp command beginning with you username through the end of the path must be wrapped in quotes.
+:warning: If you are using scp on `zsh` (macOS), the portion of the scp command beginning with you username through the end of the path must be wrapped in quotes.
