@@ -55,7 +55,7 @@ work/f5/bc61f8bb9648daa4b8847cc5b48527:
 
 Based on the naming of your output work directory, pick a nested subdirectory and cd into it.
 
-:warning: Your directory naming will be different if you're not using exercise `03_parsing_output`, just pick one for now.
+:warning: Your directory naming will be different if you're not using exercise `exercises/03_parsing_output/work_example`, just pick one for now.
 
 ```
 cd work/41/83b3062b0d4389697af9068e0b4fc2
