@@ -2,11 +2,14 @@
 
 Now that we've covered the basics of channels, processes, workflows, and choosing containers, it's time to put what we've learned into a framework that we can actually apply to common sequence analysis pipelines.
 
+
 ## Practice Dataset
 
 For this pipeline, we'll be using a practice RNA-Seq [dataset from the Griffith Lab](https://github.com/griffithlab/rnaseq_tutorial/wiki/RNAseq-Data). This dataset is ideal for practice because it consists of 6 human RNA samples subset down to the 22nd chromosome only.
 
 ## Input Fastq Files with fromFilePairs
+
+Let's head over to `exercises/06_nextflow_containers/pipeline` to view a Nextflow pipeline setup for use of singularity containers.
 
 In our `main.nf` file, we see a new operator, `fromFilePairs`.
 
