@@ -19,12 +19,12 @@ You are now in the home directory on a `login node`. Notice how the text to the 
 The salloc command, like many slurm commands, requires users to request a project account, partition, qos, nodes, ntasks, and time. Here's an example request for a node with 2 maximum processes running at a given time.
 
 ```
-salloc --account <ACCOUNT> \
-  --partition=<PARTITION> \
-  --qos=<QOS> \
+salloc --account isaac-utk0262 \
+  --partition=short \
+  --qos=short \
   --nodes=1 \
-  --ntasks=2 \
-  --time=0-00:30:00
+  --ntasks=4 \
+  --time=0-03:00:00
 ```
 
 After running the command, you should see a message similar to the following:
@@ -77,6 +77,10 @@ By default, Singularity is already available on ISAAC-NG. To see the version run
 ```
 singularity --version
 ```
+
+# Locating our project directory
+
+
 
 # Summary
 
