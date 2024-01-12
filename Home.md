@@ -14,6 +14,7 @@ Welcome to the NF_workshop wiki!
 ## Data used in this course:
 We'll be using a practice RNA-Seq [dataset from the Griffith Lab](https://github.com/griffithlab/rnaseq_tutorial/wiki/RNAseq-Data). If you would like to practice on an alternative small dataset consisting of fastq files, you are welcome to do so.
 
+To Download the data, in your personal UTK0262 NF_workshop directory, navigate to `raw_data/fastq_seqs`. Run the `get_fastq_seqs.sh` script to start downloading the raw fastq reads. While they download, continue below.
 
 ## Other useful resources:
 Nextflow:
