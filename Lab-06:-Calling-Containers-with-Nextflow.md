@@ -35,4 +35,30 @@ input:
 
 ## Process Directives for Container Use
 
-While we're in `modules/fastqc.nf`, 
+While we're in `modules/fastqc.nf`, let's inspect the new process directive `container`, directly above the input portion of the FASTQC process.
+
+```
+container = "quay.io/biocontainers/fastqc:0.12.1--hdfd78af_0"
+```
+
+This specifies that the script portion of the process will be called inside a container, specifically the quay.io biocontainers image specified. Our previous process examples have relied only upon commands and tools available in the working shell environment, which is where Nextflow defaults to if no container or package is specified.
+
+:star: How do we know which container software is being used?
+
+:star: Where is the container image being stored?
+
+## Nextflow Configuration Settings for Containers with Singularity
+
+Let's look at the `nextflow.config` file for this pipeline.
+
+Midway down the file, we see new settings defining a [singularity scope](https://www.nextflow.io/docs/latest/config.html#scope-singularity).
+
+```
+singularity {
+    enabled = true
+    cacheDir = "${HOME}/singularity/"
+    autoMounts = true
+}
+```
+
+In this case, singularity is enabled to call our process containers, the cache directory is set to save image data to `$HOME/singluarity`, and `automounts` are enabled.
