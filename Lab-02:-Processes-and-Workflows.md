@@ -1,6 +1,6 @@
 # Processes and Workflows
 
-To begin, navigate to the directory within `exercises`, `01_processes_and_workflows`, and `pipeline`. This exercise contains the simplest example of a nextflow pipeline possible where both processes and workflow are stored in a single file, "main.nf".
+To begin, navigate to the directory within `exercises/01_processes_and_workflows/pipeline`. This exercise contains the simplest example of a nextflow pipeline possible where both processes and workflow are stored in a single file, "main.nf".
 
 Using a text editor such as nano or vim, inspect the contents of main.nf:
 
