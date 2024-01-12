@@ -14,12 +14,24 @@ You'll need to enter your UTK CAS password, then choose the preferred 2FA login 
 
 You are now in the home directory on a `login node`. Notice how the text to the left of the shell prompt displays your username followed by "@login"? While in the login node, you can use most of the familiar command line tools, but **this is not the appropriate environment to do anything computationally demanding**. In order to run actual tools for analysis, we'll need to request resources which are being shared with many other users. The resource manager, slurm, has many different associated commands for requesting nodes, RAM, and CPUs. For this workshop, we'll be requesting a small amount of resources that we can actively interact with using the `salloc` command.
 
-# Locating the project directory
+# Setting up the project directory
 
 Attendees of this workshop have a dedicated project directory on ISAAC-NG.
 
 ```
 cd /lustre/isaac/proj/UTK0262/
+```
+
+After changing to UTK0262, go ahead and make a project directory with your username.
+
+```
+mkdir <your username goes here>
+```
+
+Then clone the NF_workshop repository.
+
+```
+git clone https://github.com/ryandkuster/NF_workshop.git
 ```
 
 # Request interactive computing resources using salloc
