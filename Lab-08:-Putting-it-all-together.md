@@ -38,7 +38,7 @@ workflow {
 
 Our workflow checks if the `params.fastq_seqs` variable is defined within an `if` block. A second, nested if block allows for an optional fastqc and multiqc quality control statistics (toggled on or off with `params.skip_qc`). After the optional QC steps, `STAR_INDEX` creates an index which is passed to the alignment step, `STAR_MAP`.
 
-:star:Take a moment to see if you can tell where every `params` parameter is coming from.
+:star: Take a moment to see if you can tell where every `params` parameter is coming from.
 
 
 ### Inspecting the configuration
@@ -77,8 +77,6 @@ timeline{
 
 :star: Notice anything new?
 
-We've added a process label "star" under the process scope:
-
 ```
 process {
     publish_dir = "${params.publish_dir}"
@@ -87,3 +85,5 @@ process {
         }
 }
 ```
+
+Here we're using the variable "publish_dir" from our 'params scope' (also our command line input) and we're making it available to the `process scope`. We've also added a `label` called "star".
