@@ -2,9 +2,9 @@ Welcome to the NF_workshop wiki!
 
 ## Agenda
 
-- [[Day 1]] - Tuesday, January 16
-- [[Day 2]] - Wednesday, January 17
-- [[Day 3]] - Thursday, January 18
+- [[Day 1]] - Tuesday, January 23
+- [[Day 2]] - Wednesday, January 24
+- [[Day 3]] - Thursday, January 25
 
 
 ## Before the workshop begins, please check out:
