@@ -5,4 +5,5 @@ Nano is a great introductory text editor, but it has its limits. Here are some c
 - save: `ctrl + s`
 - exit: `ctrl + x`
 - undo: press and release `esc`, then `u`
+- To delete a line: `ctrl + k`
 
