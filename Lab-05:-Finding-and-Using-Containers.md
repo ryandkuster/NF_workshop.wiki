@@ -11,7 +11,7 @@ Good places to find bioinformatics containers include:
 
 For this pipeline, we'll be using a practice RNA-Seq [dataset from the Griffith Lab](https://github.com/griffithlab/rnaseq_tutorial/wiki/RNAseq-Data). This dataset is ideal for practice because it consists of 6 human RNA samples subset down to the 22nd chromosome only.
 
-If you haven't already done so, navigate to the `NF_workshop directory`, `raw_data`, and `fastq_seqs`. Run the `get_fastq_seqs.sh` script to start downloading the raw fastq reads. While they download, continue below.
+If you haven't already done so, navigate to the `/lustre/isaac/proj/UTK0262/<your_username>/NF_workshop/raw_data/fastq_seqs`. Run the `get_fastq_seqs.sh` script to start downloading the raw fastq reads. While they download, continue below.
 
 ## Find FastQC Image
 
@@ -29,7 +29,7 @@ After assessing the tags and finding the desired version, click on "Fetch Tag" a
 
 <img src='https://github.com/ryandkuster/NF_workshop/blob/main/images/quay_fetch.png' width="800">
 
-Because ISAAC-NG has singularity already available, we can go ahead and pull this image using the singularity pull command. Given that this image is a docker image, we will need to pull the image by prefixing the above "quay" path with "docker://".
+Because ISAAC-NG has singularity already available, we can go ahead and pull this image using the singularity pull command. Given that this image is a docker image, we will need to pull the image by prefixing the above "quay" path with `docker://`
 
 ```
 singularity pull docker://quay.io/biocontainers/fastqc:0.12.1--hdfd78af_0
