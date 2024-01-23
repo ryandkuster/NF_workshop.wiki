@@ -1,5 +1,7 @@
 ## Agenda
 
+[Day 1 recording](https://drive.google.com/file/d/1w4KYtzqYu_kS94-ztVcCuwsU0buErgYp/view?usp=share_link)
+
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
 |9:00    |[Workshop Overview](https://docs.google.com/presentation/d/1l7cQ8ZyXLAD22mhLSe1oPJonTqIcWuQr0A_wZCMTkns/edit?usp=share_link)|                                    |Ryan          |
