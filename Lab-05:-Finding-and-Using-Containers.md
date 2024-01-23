@@ -31,8 +31,13 @@ After assessing the tags and finding the desired version, click on "Fetch Tag" a
 
 Because ISAAC-NG has singularity already available, we can go ahead and pull this image using the singularity pull command. Given that this image is a docker image, we will need to pull the image by prefixing the above "quay" path with `docker://`
 
-```
+```bash
 singularity pull docker://quay.io/biocontainers/fastqc:0.12.1--hdfd78af_0
+```
+
+HOWEVER, you don't have to run this command as this has already been copied to a bash script for you in `<your_username>/NF_workshop/exercises/05_singularity/pull_fastqc.sh`. Go to dir `05_singularity` and run -
+```bash
+bash pull_fastqc.sh
 ```
 
 Now we should have "fastqc:0.12.1--hdfd78af_0.sif" sitting in our current directory. Let's take a look at it!
@@ -41,7 +46,7 @@ Now we should have "fastqc:0.12.1--hdfd78af_0.sif" sitting in our current direct
 
 Let's run our container in such a way that we can "hop inside" the container and see what it has to offer. Run the following:
 
-```
+```bash
 singularity shell -B <full path to fastq sequences> fastqc_0.12.1--hdfd78af_0.sif
 ```
 
@@ -49,7 +54,7 @@ singularity shell -B <full path to fastq sequences> fastqc_0.12.1--hdfd78af_0.si
 
 Once the image loads, try the following commands:
 
-```
+```bash
 cat /etc/os-release
 ```
 
@@ -57,7 +62,7 @@ The output tells us that the architecture of this container is built on "Debian 
 
 Now let's make sure fastqc is available in our path by running "--version". Let's also change to our "fastq_seqs" directory to actually test out the image.
 
-```
+```bash
 cd <path to fastq seqs>
 
 fastqc --version
@@ -78,7 +83,7 @@ exit
 
 Now that we've seen the functionality of running a Singularity container interactively, we can run the same FastQC command outside the container using `exec`.
 
-```
+```bash
 cd <path to fastq seqs>
 
 mkdir exec_test
@@ -88,4 +93,4 @@ fastqc -o exec_test \
   HBR_Rep2_ERCC-Mix2_Build37-ErccTranscripts-chr22.read2.fastq.gz
 ```
 
-Here we used the $PWD environmental variable to tell Singularity to bind to our current working directory.
+Here we used the `$PWD` environmental variable to tell Singularity to bind to our current working directory.
