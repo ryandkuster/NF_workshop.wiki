@@ -1,5 +1,7 @@
 ## Agenda
 
+[Day 2 recording](https://drive.google.com/file/d/1-jGwL7xjj-0KdstLkwKziVHGWZ4_5DdJ/view?usp=sharing)
+
 |**Time**|**Lecture**                |**Lab**                      |**Instructor**|
 |:-      |:-                         |:-                           |:-            |
 |9:00    |[Nextflow projects](https://docs.google.com/presentation/d/1eN9WsMwuMYXcadT9U5QTgBHtRlzzd6gWFKMphTlP7qg/edit?usp=share_link)|                             |Ryan          |
