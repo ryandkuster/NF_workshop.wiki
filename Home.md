@@ -26,3 +26,7 @@ Nextflow:
 Containers:
 - [Moreau et al 2023 Containers for computational reproducibility](https://www.nature.com/articles/s43586-023-00236-9)
 - [BioContainers recipes](https://github.com/BioContainers/containers)
+
+Upcoming workshops of interest:
+- [Orientation to ISAAC-NG (Jan 26)](https://workshop.utk.edu/workshopinfo.php?workshop=1255)
+- [Git: A lab notebook for your computational work (Feb 2)](https://workshop.utk.edu/workshopinfo.php?workshop=1256)
