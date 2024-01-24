@@ -1,6 +1,7 @@
 ## Agenda
 
-[Day 2 recording](https://drive.google.com/file/d/1-jGwL7xjj-0KdstLkwKziVHGWZ4_5DdJ/view?usp=sharing)
+[Day 2 recording](https://drive.google.com/file/d/1-jGwL7xjj-0KdstLkwKziVHGWZ4_5DdJ/view?usp=sharing)  
+[Day 2 recording (missed lab 6 content)](https://drive.google.com/file/d/1UlCGuTXtkzD6z6_LPiq7lYk5K4_l3IfD/view?usp=sharing)
 
 |**Time**|**Lecture**                |**Lab**                      |**Instructor**|
 |:-      |:-                         |:-                           |:-            |
