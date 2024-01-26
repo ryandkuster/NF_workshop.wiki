@@ -1,5 +1,7 @@
 ## Agenda
 
+[Day 3 recording](https://drive.google.com/file/d/1nxvk-5dbnQ96ljBBL5GkmCLjQZU-mQfZ/view?usp=sharing)
+
 |**Time**|**Lecture**                |**Lab**                      |**Instructor**|
 |:-      |:-                         |:-                           |:-            |
 |9:00    |                           |[[Lab 06: Calling Containers with Nextflow]]|Ryan          |
